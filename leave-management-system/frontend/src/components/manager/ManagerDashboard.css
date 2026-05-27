@@ -1,0 +1,72 @@
+.leaveview-container {
+  padding: 20px;
+}
+
+.leaveview-title {
+  margin-bottom: 20px;
+}
+
+.leaveview-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leaveview-table th {
+  text-align: left;
+  font-size: 12px;
+  color: #64748b;
+  border-bottom: 1px solid #eee;
+  padding: 12px;
+  background-color: #f9fafb;
+}
+
+.leaveview-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.employee-id {
+  font-weight: bold;
+  color: #4a5568;
+}
+
+.employee-name {
+  font-weight: bold;
+}
+
+.leave-reason {
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.comment-input {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 4px;
+  width: 100%;
+}
+
+.btn-approve,
+.btn-reject {
+  cursor: pointer;
+  background: none;
+  border: 1px solid #ddd;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.btn-approve {
+  color: green;
+  margin-right: 5px;
+}
+
+.btn-reject {
+  color: red;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}

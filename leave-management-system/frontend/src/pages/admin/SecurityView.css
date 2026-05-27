@@ -1,0 +1,45 @@
+.security-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 400px;
+}
+
+.security-title {
+  margin-bottom: 20px;
+}
+
+.security-field {
+  margin-bottom: 15px;
+}
+
+.security-label {
+  font-size: 12px;
+  display: block;
+}
+
+.security-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-top: 5px;
+  outline: none;
+}
+
+.security-button {
+  width: 100%;
+  padding: 12px;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.security-button:hover {
+  transform: scale(1.02);
+  opacity: 0.9;
+}

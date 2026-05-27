@@ -1,0 +1,56 @@
+.user-control-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.table-card {
+  padding: 0;
+}
+
+.table-card .card-header {
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+}
+
+.role-badge-small {
+  padding: 0.25rem 0.625rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.role-manager { background: #eff6ff; color: #3b82f6; }
+.role-admin { background: #fef2f2; color: #ef4444; }
+.role-employee { background: #f0fdf4; color: #22c55e; }
+
+.action-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.edit-link {
+  background: none;
+  border: none;
+  color: #3b82f6;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.delete-link {
+  background: none;
+  border: none;
+  color: #ef4444;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+  border-radius: 4px;
+}

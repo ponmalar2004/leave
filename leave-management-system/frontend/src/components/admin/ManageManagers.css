@@ -1,0 +1,52 @@
+.managers-container {
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.manager-form {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.form-input {
+  padding: 8px;
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.btn-add {
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.manager-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.manager-table th {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 2px solid #eee;
+}
+
+.manager-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.btn-delete {
+  color: red;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-weight: bold;
+}

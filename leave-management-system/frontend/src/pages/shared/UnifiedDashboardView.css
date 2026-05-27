@@ -1,0 +1,188 @@
+.dashboard-wrapper{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.stats-grid{
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card{
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.section-title{
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.section-subtitle{
+  margin: 4px 0 20px 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.primary-btn{
+  padding: 10px 20px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondary-btn{
+  padding: 8px 16px;
+  background: #f1f5f9;
+  color: #475569;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.department-grid{
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.department-box{
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.department-box h5{
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #334155;
+}
+
+.dept-row{
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.leave-form{
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.input-group{
+  flex: 1 1 150px;
+}
+
+.reason-group{
+  flex: 2 1 200px;
+}
+
+.input-group label{
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.input-group input{
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.activity-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.activity-table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.activity-table thead tr{
+  background: #f8fafc;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.activity-table th{
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.activity-table td{
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 13px;
+  color: #475569;
+}
+
+.employee-name{
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.status-approved{
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-rejected{
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.status-pending{
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: #fef9c3;
+  color: #a16207;
+}
+
+.empty-row{
+  text-align: center;
+  padding: 30px;
+  color: #94a3b8;
+}

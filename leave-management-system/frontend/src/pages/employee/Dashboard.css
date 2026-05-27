@@ -1,0 +1,344 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 24px;
+  background-Color: #f8fafc;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #3f4254;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 2rem;
+}
+
+.profile-card {
+  grid-column: span 4;
+}
+
+.balances-row {
+  grid-column: span 8;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.balance-card {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+}
+
+.balance-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #b5b5c3;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.balance-count {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.history-card {
+  grid-column: span 8;
+}
+
+.notifications-card {
+  grid-column: span 4;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.profile-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-info h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #7e8299;
+}
+
+.profile-info p {
+  font-size: 0.85rem;
+  color: #3699ff;
+}
+
+.profile-info .dept {
+  color: #3699ff;
+  font-weight: 400;
+}
+
+.btn-outline {
+  padding: 0.4rem 1rem;
+  font-size: 0.8rem;
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.btn-outline:hover {
+  background: var(--primary-soft);
+}
+
+/* Premium Notifications Card UI */
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 500px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.notifications-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.notifications-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.notifications-list::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+.notifications-list::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+.notification-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.notification-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(82, 63, 105, 0.08);
+  border-color: rgba(54, 153, 255, 0.25);
+}
+
+.notif-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem 1.15rem;
+}
+
+.notif-title-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.notif-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+
+.notif-main-msg {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #3f4254;
+  line-height: 1.45;
+}
+
+.notif-time-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ===== REMARK / COMMENT BUBBLE — PROMINENT ===== */
+.notif-remarks-bubble {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1.2rem;
+  border-radius: 0 0 14px 14px;
+  border-left: none;
+  border-top: 3px solid transparent; /* will be overridden by status class */
+  margin-top: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.notif-remarks-bubble:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.notif-remarks-bubble.approved {
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  border-top-color: #10b981;
+}
+
+.notif-remarks-bubble.rejected {
+  background: linear-gradient(135deg, #fef2f2, #fee2e2);
+  border-top-color: #ef4444;
+}
+
+.notif-remarks-bubble.pending {
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+  border-top-color: #fbbf24;
+}
+
+.notif-remarks-header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.notif-remarks-header.approved {
+  color: #10b981;
+}
+
+.notif-remarks-header.rejected {
+  color: #ef4444;
+}
+
+.notif-remarks-header.pending {
+  color: #d97706;
+}
+
+.notif-remarks-text {
+  font-size: 0.96rem;
+  color: #1e293b;
+  font-weight: 600;
+  line-height: 1.5;
+  word-break: break-word;
+  padding-top: 0.2rem;
+}
+
+.notif-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.notif-empty p {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* ===== PAGINATION CONTROLS ===== */
+.pagination-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.85rem 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.pagination-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--primary);
+  background: transparent;
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: var(--primary);
+  color: #fff;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  border-color: var(--text-muted);
+  color: var(--text-muted);
+}
+
+.pagination-info {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #7e8299;
+}
+
+@media (max-width: 1200px) {
+
+  .profile-card,
+  .balances-row,
+  .history-card,
+  .notifications-card {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 640px) {
+  .balances-row {
+    grid-template-columns: 1fr;
+  }
+}

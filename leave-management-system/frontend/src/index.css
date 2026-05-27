@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #3699ff;
+  --primary-dark: #187de4;
+  --primary-soft: rgba(54, 153, 255, 0.1);
+  --bg-main: #f3f6f9;
+  --bg-card: #ffffff;
+  --sidebar-bg: #1b1b28;
+  --sidebar-text: #7e8299;
+  --sidebar-active-bg: #181c32;
+  --sidebar-active-text: #3699ff;
+  --text-main: #3f4254;
+  --text-muted: #b5b5c3;
+  --border: #ebedf3;
+  --status-approved: #1bc5bd;
+  --status-pending: #ffa800;
+  --status-rejected: #f64e60;
+  --sidebar-width: 265px;
+  --header-height: 65px;
+  --transition: all 0.2s ease;
+  --shadow-sm: 0 0 20px 0 rgba(0,0,0,0.05);
+  --shadow-md: 0 0 50px 0 rgba(82,63,105,0.15);
+  --radius-lg: 0.85rem;
+  --radius-md: 0.45rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+#root {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.app-container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+
+.main-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: var(--sidebar-width);
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: none;
+  transition: margin-left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar-collapsed .main-wrapper {
+  margin-left: 70px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .main-wrapper {
+    margin-left: 0;
+  }
+  .main-content {
+    padding: 1rem;
+  }
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.card {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  border: none;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.card-header h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #3f4254;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  border: none;
+  font-size: 0.85rem;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+/* Table Styles from Image */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 1rem 0;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #b5b5c3;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--border);
+}
+
+td {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+  color: #3f4254;
+  vertical-align: middle;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* Role colors from image */
+.role-manager { color: #3699ff; font-weight: 600; font-size: 0.8rem; }
+.role-admin { color: #f64e60; font-weight: 600; font-size: 0.8rem; }
+.role-employee { color: #1bc5bd; font-weight: 600; font-size: 0.8rem; }
+
+.action-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.edit-link { color: #3699ff; text-decoration: none; font-weight: 600; font-size: 0.8rem; }
+.delete-link { color: #f64e60; text-decoration: none; font-weight: 600; font-size: 0.8rem; }
+
+.status-badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.status-approved { background: #c9f7f5; color: #1bc5bd; }
+.status-pending { background: #fff4de; color: #ffa800; }
+.status-rejected { background: #ffe2e5; color: #f64e60; }
